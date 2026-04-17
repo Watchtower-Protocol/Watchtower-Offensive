@@ -1,0 +1,3 @@
+scapy==2.5.0
+impacket==0.11.0
+requests==2.31.0
